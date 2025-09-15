@@ -25,6 +25,29 @@ A simple e-commerce platform built with **Java**, **Spring Boot**, **MySQL**, an
 
 ---
 
+## API Endpoints
+
+## API Endpoints
+
+| HTTP Method | Path                   | Description                                          | Controller           |
+|-------------|------------------------|------------------------------------------------------|----------------------|
+| GET         | `/`                    | Show landing page                                    | HomeController       |
+| GET         | `/home`                | Show home page                                       | HomeController       |
+| GET         | `/products`            | List all products                                    | ProductController    |
+| GET         | `/cart`                | View cart                                            | CartController       |
+| POST        | `/cart/add`            | Add a product to cart                                | CartController       |
+| POST        | `/cart/remove`         | Remove a product from cart                           | CartController       |
+| POST        | `/cart/checkout`       | Proceed to checkout (redirects to `/checkout`)       | CartController       |
+| GET         | `/checkout`            | Show checkout page                                   | CheckoutController   |
+| POST        | `/checkout`            | Submit checkout form, process and save order         | CheckoutController   |
+| GET         | `/receipt/{orderId}`   | Show the receipt page for a specific order           | CheckoutController   |
+| GET         | `/register`            | Display user registration form                       | UserController       |
+| POST        | `/register`            | Submit registration data and create new user         | UserController       |
+| GET         | `/login`               | Show user login form                                 | UserController       |
+| GET         | `/reviews`             | List all product/service reviews                     | ReviewController     |
+
+---
+
 ## Project Structure
 
 | Layer         | Description                   | Example Files                          |
