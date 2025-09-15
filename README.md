@@ -74,8 +74,8 @@ A simple e-commerce platform built with **Java**, **Spring Boot**, **MySQL**, an
 1. **Clone the Repository**
 
     ```bash
-    git clone https://github.com/yourusername/ecom-springboot-app.git
-    cd ecom-springboot-app
+    git clone https://github.com/sarankirthic/ecommerce.git
+    cd ecommerce
     ```
 
 2. **Configure MySQL Database**
